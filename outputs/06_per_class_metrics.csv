@@ -1,0 +1,5 @@
+label,precision,recall,f1,support
+"Credit reporting, repair, or other",0.0,0.0,0.0,0
+Debt collection,0.91,0.9,0.91,547
+Consumer Loan,0.88,0.89,0.89,600
+Mortgage,0.94,0.94,0.94,600

@@ -1,0 +1,14 @@
+Accuracy: 0.9107
+F1 (weighted): 0.9108
+F1 (macro): 0.9106
+
+                                    precision    recall  f1-score   support
+
+Credit reporting, repair, or other       0.00      0.00      0.00         0
+                   Debt collection       0.91      0.90      0.91       547
+                     Consumer Loan       0.88      0.89      0.89       600
+                          Mortgage       0.94      0.94      0.94       600
+
+                          accuracy                           0.91      1747
+                         macro avg       0.68      0.68      0.68      1747
+                      weighted avg       0.91      0.91      0.91      1747
